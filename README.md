@@ -1,4 +1,4 @@
-# openshell-placeholder-scrub
+# hermes-openshell-placeholder-scrub
 
 A [Hermes](https://hermes-agent.nousresearch.com/) plugin that stops an
 OpenShell credential-placeholder marker in tool output from permanently
@@ -49,7 +49,9 @@ file itself never contains the contiguous prefix.
 
 ## Install
 
-This repository is public, so install it directly — no manual folder copy:
+This repository is public, so install it directly — no manual folder copy
+(the plugin is named `hermes-openshell-placeholder-scrub`; the repository
+slug is being renamed to match, and GitHub redirects the old slug):
 
 ```bash
 hermes plugins install NextGenContributions/openshell-placeholder-scrub --enable
@@ -69,11 +71,11 @@ scan, loading new code in new sessions. Verify anytime:
 
 ```bash
 hermes plugins check-updates          # want: class git at the latest SHA
-hermes plugins doctor openshell-placeholder-scrub
+hermes plugins doctor hermes-openshell-placeholder-scrub
 ```
 
 No configuration is required; there are no settings. To disable, use
-`hermes plugins disable openshell-placeholder-scrub`.
+`hermes plugins disable hermes-openshell-placeholder-scrub`.
 
 ## Sandboxed Hermes (OpenShell fleet shape)
 
