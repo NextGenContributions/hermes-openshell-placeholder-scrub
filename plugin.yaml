@@ -1,0 +1,12 @@
+name: openshell-placeholder-scrub
+version: "1.0.0"
+description: >-
+  Replaces OpenShell credential-placeholder markers in tool results and
+  final assistant output before they enter conversation history, so a
+  printed env value or grepped repo file cannot permanently poison a
+  sandboxed Hermes session (403 credential_placeholder_in_request_body).
+author: NextGenContributions
+kind: standalone
+provides_hooks:
+  - transform_tool_result
+  - transform_llm_output
