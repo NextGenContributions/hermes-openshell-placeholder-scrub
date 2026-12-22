@@ -1,12 +1,12 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "hermes-openshell-placeholder-scrub",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Replaces OpenShell credential-placeholder markers in tool results and final assistant output before they enter conversation history, so a printed env value or grepped repo file cannot permanently poison a sandboxed Hermes session.",
   "author": {
     "name": "NextGenContributions"
   },
-  "repository": "https://github.com/NextGenContributions/openshell-placeholder-scrub",
+  "repository": "https://github.com/NextGenContributions/hermes-openshell-placeholder-scrub",
   "keywords": [
     "hermes",
     "openshell",

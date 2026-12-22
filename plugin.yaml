@@ -1,5 +1,5 @@
 name: hermes-openshell-placeholder-scrub
-version: "2.0.0"
+version: "2.0.1"
 description: >-
   Replaces OpenShell credential-placeholder markers in tool results and
   final assistant output before they enter conversation history, so a

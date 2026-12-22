@@ -49,19 +49,17 @@ file itself never contains the contiguous prefix.
 
 ## Install
 
-This repository is public, so install it directly — no manual folder copy
-(the plugin is named `hermes-openshell-placeholder-scrub`; the repository
-slug is being renamed to match, and GitHub redirects the old slug):
+This repository is public, so install it directly — no manual folder copy:
 
 ```bash
-hermes plugins install NextGenContributions/openshell-placeholder-scrub --enable
+hermes plugins install NextGenContributions/hermes-openshell-placeholder-scrub --enable
 ```
 
 For a specific profile, prefix with `--profile` (or use that profile's
 wrapper):
 
 ```bash
-hermes --profile <name> plugins install NextGenContributions/openshell-placeholder-scrub --enable
+hermes --profile <name> plugins install NextGenContributions/hermes-openshell-placeholder-scrub --enable
 ```
 
 Installing this way creates a **tracked git install**: the gateway re-checks
@@ -83,10 +81,10 @@ Install into every profile that runs a gateway, then restart the gateway
 process so plugin discovery picks it up:
 
 ```bash
-hermes plugins install NextGenContributions/openshell-placeholder-scrub --enable
-hermes --profile hebe plugins install NextGenContributions/openshell-placeholder-scrub --enable
-hermes --profile peitho plugins install NextGenContributions/openshell-placeholder-scrub --enable
-hermes --profile zeus plugins install NextGenContributions/openshell-placeholder-scrub --enable
+hermes plugins install NextGenContributions/hermes-openshell-placeholder-scrub --enable
+hermes --profile hebe plugins install NextGenContributions/hermes-openshell-placeholder-scrub --enable
+hermes --profile peitho plugins install NextGenContributions/hermes-openshell-placeholder-scrub --enable
+hermes --profile zeus plugins install NextGenContributions/hermes-openshell-placeholder-scrub --enable
 ```
 
 To survive a fresh sandbox volume, bake the install into the image's
